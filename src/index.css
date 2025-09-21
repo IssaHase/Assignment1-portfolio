@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.92);
+  background: #0f1115;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+a { color: #7aa2ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: url("./assets/photo11.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white; /* ensures text is readable */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.container {
+  padding: 2rem;
+  text-align: center; /* center content on all pages */
+}
+
+.content {
+  background: rgba(0, 0, 0, 0.6); /* semi-transparent overlay for readability */
+  padding: 2rem;
+  border-radius: 12px;
+  display: inline-block;
+  margin: 2rem auto;
+}

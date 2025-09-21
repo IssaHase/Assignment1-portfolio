@@ -1,0 +1,189 @@
+/* --- Layout --- */
+.site-header { padding: 32px 16px 12px; text-align: center; }
+.site-title {
+  margin: 0 0 12px;
+  font-size: clamp(28px, 3.4vw, 42px);
+  letter-spacing: 0.3px;
+}
+
+.navbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 10px 14px;
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+}
+.logo { width: 44px; height: 44px; border-radius: 8px; object-fit: cover; }
+
+.navbar a {
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: rgba(255,255,255,0.95);
+}
+.navbar a:hover { background: rgba(255,255,255,0.12); }
+
+/* outer page container */
+.container {
+  max-width: 980px;          /* keeps things centered + same width on all pages */
+  margin: 0 auto;
+  padding: 18px 16px 60px;
+}
+
+/* centered section content */
+.content {
+  max-width: 760px;          /* <<< main centering control */
+  margin: 0 auto;
+  text-align: center;        /* <<< center all text */
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin: 6px 6px 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: #1f2430;
+  color: #fff;
+}
+.btn--primary {
+  background: #5b9dff;
+  border-color: #5b9dff;
+}
+.btn:hover { filter: brightness(1.06); }
+
+/* avatar on About */
+.avatar {
+  width: 160px; height: 160px; object-fit: cover;
+  border-radius: 14px; display: block; margin: 8px auto 12px;
+}
+
+/* Projects/Services cards */
+.list { margin-top: 10px; }
+.row {
+  display: flex; gap: 16px; align-items: center;
+  padding: 16px; margin: 14px 0;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 8px 24px rgba(0,0,0,.25);
+}
+.row img { width: 110px; height: 110px; border-radius: 12px; object-fit: cover; }
+.row-text h3 { margin: 0 0 6px; }
+.row-text p  { margin: 0; opacity: 0.95; }
+
+/* Contact form */
+.contact-form {
+  display: grid; gap: 10px;
+  max-width: 640px; margin: 12px auto 0; text-align: left;
+}
+.contact-form label { display: grid; gap: 6px; }
+.contact-form input, .contact-form textarea {
+  padding: 10px; border-radius: 10px;
+  border: 1px solid rgba(255,255,255,.15);
+  background: #1a1f2b; color: #fff;
+}
+.contact-form button { margin-top: 4px; }
+
+/* helpful minor tweaks */
+h2 { margin: 10px 0 8px; }
+h3 { margin: 10px 0 6px; }
+p  { margin: 8px 0; }
+.link { color: #9cc4ff; }
+
+.card {
+  background: rgba(0, 0, 0, 0.6); /* semi-transparent */
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 800px;   /* increased from ~400px */
+  width: 90%;         /* ensures responsiveness */
+  color: white;
+  text-align: center;
+}
+
+.contact-form,
+.services-container {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 1000px;   /* much wider now */
+  width: 90%;          /* responsive */
+  color: white;
+  text-align: center;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  width: 100%;   /* stretch across */
+  margin: 0.5rem 0;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: none;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  width: 100%;   /* take full width of the container */
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+
+
+/* Contact form container */
+.contact-container {
+  max-width: 700px; /* wider box */
+  margin: 3rem auto;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Form fields */
+.contact-container input,
+.contact-container textarea {
+  width: 90%; /* take most of the width */
+  padding: 12px;
+  margin: 10px auto;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: white;
+  font-size: 1rem;
+  display: block;
+}
+
+/* Button */
+.contact-container button {
+  width: 50%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #444;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-container button:hover {
+  background: #646cff;
+}
